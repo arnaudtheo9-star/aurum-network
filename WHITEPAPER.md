@@ -13,3 +13,19 @@ Build a transparent and community-driven blockchain.
 
 Motto
 Empires aren't printed, they're forged.
+
+## Network Specifications 
+
+Network Name: Aurum Network 
+
+Ticker: AUR 
+
+Consensus: Proof-of-Stake 
+
+Maximum Supply: 63,000,000 AUR 
+
+Block Time Target: 2 Seconds 
+
+Layer: Layer 1 
+
+Governance: Community Voting
