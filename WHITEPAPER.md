@@ -38,3 +38,12 @@ No additional AUR can ever be minted.
 Inflation Rate: 0%
 
 Validators are rewarded through network transaction fees rather than token inflation.
+
+Validators
+Phase 1: 1 Validator
+
+Phase 2: 3 Validators
+
+Phase 3: 5 to 10 Validators
+
+The network will progressively decentralize as the community grows.
