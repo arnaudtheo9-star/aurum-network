@@ -47,3 +47,23 @@ Phase 2: 3 Validators
 Phase 3: 5 to 10 Validators
 
 The network will progressively decentralize as the community grows.
+
+## Aurum Network Parameters 
+
+Consensus: Proof-of-Stake 
+
+Maximum Supply: 63,000,000 AUR 
+
+Inflation: 0% 
+
+Block Time: 2 Seconds 
+
+Transaction Finality: Fast Token 
+
+Symbol: AUR 
+
+Governance: Community Voting 
+
+Primary Logo: Aurum Warrior 
+
+Secondary Logo: Aurum Hexagon A
