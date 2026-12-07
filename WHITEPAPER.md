@@ -1,0 +1,15 @@
+Aurum Network
+Vision
+Aurum Network is an independent Layer 1 Proof-of-Stake blockchain inspired by the values of gold, sovereignty and long-term durability.
+
+Blockchain
+Chain Name: Aurum Network
+Symbol: AUR
+Consensus: Proof-of-Stake
+Maximum Supply: 63,000,000 AUR
+Block Time Target: 2 seconds
+Mission
+Build a transparent and community-driven blockchain.
+
+Motto
+Empires aren't printed, they're forged.
