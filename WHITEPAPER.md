@@ -29,3 +29,12 @@ Block Time Target: 2 Seconds
 Layer: Layer 1 
 
 Governance: Community Voting
+
+Monetary Policy
+Aurum Network has a fixed maximum supply of 63,000,000 AUR.
+
+No additional AUR can ever be minted.
+
+Inflation Rate: 0%
+
+Validators are rewarded through network transaction fees rather than token inflation.
